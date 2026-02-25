@@ -1,0 +1,10 @@
+from tkinter import *
+win = Tk()
+win.title("Cinema Booking")
+text = Label(win, text = "How many tickets would you like to have?")
+text.pack()
+spin = Spinbox(win, from_ = 0, to = 99)
+spin.pack()
+btn = Button(win, text = "Book Now!", fg = "black", bg = "yellow")
+btn.pack()
+win.mainloop()
